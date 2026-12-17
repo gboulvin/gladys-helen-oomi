@@ -13,5 +13,17 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the Helen / Oomi integration, created from the Gladys JavaScript template.
+- Finnish spot electricity price device: price now, average, lowest and highest price of the day (c/kWh, contract margin included) and a "cheap price now" flag, read from the public market data (cloud, Finland only).
+- Configuration: contract margin, cheap and expensive thresholds, refresh interval, and a "Test the price service" button.
+- Scene trigger "Price level changed", scene actions "Refresh the spot prices" and "Find the cheapest period", and the "Spot prices" dashboard widget.
+- Cover image and documentation in English, French, German and Spanish.
+
+### Changed
+
+- The SDK `@gladysassistant/integration-sdk` is at its latest version (0.16.1); no upgrade was needed.
+
+### Removed
+
+- The template's demonstration devices (weather station, plug, light, switch, camera, motion sensor), the `identify` action and the `demo_status` widget.
 
 [Unreleased]: https://github.com/gboulvin/gladys-helen-oomi/commits/main
